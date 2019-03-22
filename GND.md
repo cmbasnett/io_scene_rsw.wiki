@@ -1,9 +1,6 @@
-This document describes the format of Ragnarok Online .GND (ground) files.
+This document describes the format of Ragnarok Online .GND (**G**rou**ND**) files. GND files describe the ground geometry of maps, including texturing and lighting information.
 
 All binary numeric values are in [little-endian](https://en.wikipedia.org/wiki/Endianness#Little-endian) byte-order.
-
-# GND Contents
-The GND (**G**rou**ND**) files describe the ground geometry of maps, including texturing and lighting information.
 
 ## Structure
 | Name | Type | Notes |

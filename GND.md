@@ -6,7 +6,7 @@ All binary numeric values are in [little-endian](https://en.wikipedia.org/wiki/E
 | Name | Type | Notes |
 |-|-|-|
 | Magic | `char[4]` | Always `GRGN`.
-| Unknown1 | `char[2]` | Always(?) [7, 1]
+| Unknown1 | `char[2]` | Always `[1, 7]`. This is probably a version.
 | Width | `uint32` |
 | Height | `uint32` |
 | Unknown2 | `uint32` |

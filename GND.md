@@ -13,9 +13,9 @@ All binary numeric values are in [little-endian](https://en.wikipedia.org/wiki/E
 | TextureCount | `uint32` |
 | Unknown3 | `uint32` |
 | Textures | `Texture[TextureCount]`
-| UnknownsCount | `uint32` |
-| Scale | `int32[3]` | In `[X, Y, Z]` order, presumably
-| Unknowns | `Unknown[UnknownsCount]`
+| LightmapCount | `uint32` |
+| LightmapSize | `int32[3]` | In `[Width, Height, Depth]` order, presumably
+| Lightmaps | `Lightmap[LightmapCount]`
 | FaceCount | `uint32`
 | Faces | `Face[FaceCount]`
 | Tiles | `Tile[Width*Height]`
@@ -40,7 +40,7 @@ All binary numeric values are in [little-endian](https://en.wikipedia.org/wiki/E
 | Heights | `float[4]`
 | FaceIndices | `int32[3]` | Appear to be indices into the `Face` list, though values are `<= FaceCount / 2`. Unknown purpose.
 
-## Unknown
+## Lightmap
 | Name | Type | Notes |
 |-|-|-|
 | Unknown1 | `uint8[256]`

@@ -6,25 +6,19 @@ All binary numeric values are in [little-endian](https://en.wikipedia.org/wiki/E
 | Name | Type | Notes |
 |-|-|-|
 | Magic | `char[4]` | Always `GRGN`.
-| Unknown1 | `char[2]` | Always `[1, 7]`. This is probably a version.
+| Version | `char[2]` | Major, Minor
 | Width | `uint32` |
 | Height | `uint32` |
-| Unknown2 | `uint32` |
+| Scale | `float32` |
 | TextureCount | `uint32` |
-| Unknown3 | `uint32` |
-| Textures | `Texture[TextureCount]`
+| TextureNameLength | `uint32` |
+| Textures | `char[TextureCount][TextureNameLength]`
 | LightmapCount | `uint32` |
 | LightmapSize | `int32[3]` | In `[Width, Height, Depth]` order, presumably
 | Lightmaps | `Lightmap[LightmapCount]`
 | FaceCount | `uint32`
 | Faces | `Face[FaceCount]`
 | Tiles | `Tile[Width*Height]`
-
-## Texture
-| Name | Type | Notes |
-|-|-|-|
-| Path | `char[32]` | Null-terminated string with [EUC-KR](https://en.wikipedia.org/wiki/Extended_Unix_Code#EUC-KR) encoding. Bytes past the null-terminator are garbage.
-| Unknown1 | `uint8[48]`
 
 ## Face
 | Name | Type | Notes |
@@ -38,9 +32,10 @@ All binary numeric values are in [little-endian](https://en.wikipedia.org/wiki/E
 | Name | Type | Notes |
 |-|-|-|
 | Heights | `float[4]`
-| FaceIndices | `int32[3]` | Appear to be indices into the `Face` list, though values are `<= FaceCount / 2`. Unknown purpose.
+| FaceIndices | `int32[3]` | Top (+Z), Front (+Y) and Right (+X) face indices. `-1` indicates no face.
 
 ## Lightmap
 | Name | Type | Notes |
 |-|-|-|
-| Unknown1 | `uint8[256]`
+| Luminosity | `uint8[64]`
+| Color | `uint8[192]`

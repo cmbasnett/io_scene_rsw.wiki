@@ -25,8 +25,8 @@ All binary numeric values are in [little-endian](https://en.wikipedia.org/wiki/E
 |-|-|-|
 | TextureCoordinates | `float[8]` |  In the following order: `[X0, X1, X2, X3, Y0, Y1, Y2, Y3]`
 | TextureIndex | `uint16`
-| UnknownsIndex | `uint16`
-| Lighting | `uint8[4]
+| LightmapIndex | `uint16`
+| Lighting | `uint8[4]` | (RGBA color)
 
 ## Tile
 | Name | Type | Notes |

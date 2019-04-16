@@ -3,10 +3,10 @@ This document describes the format of Ragnarok Online .GND (**G**rou**ND**) file
 All binary numeric values are in [little-endian](https://en.wikipedia.org/wiki/Endianness#Little-endian) byte-order.
 
 ## Structure
-| Name | Type | Notes |
-|-|-|-|
-| Magic | `char[4]` | Always `GRGN`.
-| Version | `char[2]` | Major, Minor
+| Name | Type | Notes | Version
+|-|-|-|-|
+| Magic | `char[4]` | Always `"GRGN"`.
+| Version | `char[2]` | [Major, Minor] (eg. [1, 4] == v1.4)
 | Width | `uint32` |
 | Height | `uint32` |
 | Scale | `float32` |
@@ -32,7 +32,7 @@ All binary numeric values are in [little-endian](https://en.wikipedia.org/wiki/E
 | Name | Type | Notes |
 |-|-|-|
 | Heights | `float[4]`
-| FaceIndices | `int32[3]` | Top (+Z), Front (+Y) and Right (+X) face indices. `-1` indicates no face.
+| FaceIndices | `int32[3]` | Face indices for Z, Y and X axes, respectively. `-1` indicates no face.
 
 ## Lightmap
 | Name | Type | Notes |

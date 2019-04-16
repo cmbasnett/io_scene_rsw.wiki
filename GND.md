@@ -21,21 +21,21 @@ All binary numeric values are in [little-endian](https://en.wikipedia.org/wiki/E
 | Tiles | `Tile[Width*Height]`
 
 ## Face
-| Name | Type | Notes |
-|-|-|-|
+| Name | Type | Notes | Version
+|-|-|-|-|
 | TextureCoordinates | `float[8]` |  In the following order: `[X0, X1, X2, X3, Y0, Y1, Y2, Y3]`
 | TextureIndex | `uint16`
 | LightmapIndex | `uint16`
 | Lighting | `uint8[4]` | (RGBA color)
 
 ## Tile
-| Name | Type | Notes |
-|-|-|-|
+| Name | Type | Notes | Version
+|-|-|-|-|
 | Heights | `float[4]`
 | FaceIndices | `int32[3]` | Face indices for Z, Y and X axes, respectively. `-1` indicates no face.
 
 ## Lightmap
-| Name | Type | Notes |
-|-|-|-|
+| Name | Type | Notes | Version
+|-|-|-|-|
 | Luminosity | `uint8[64]`
 | Color | `uint8[192]`

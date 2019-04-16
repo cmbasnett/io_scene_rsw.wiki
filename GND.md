@@ -6,10 +6,10 @@ All binary numeric values are in [little-endian](https://en.wikipedia.org/wiki/E
 | Name | Type | Notes | Version
 |-|-|-|-|
 | Magic | `char[4]` | Always `"GRGN"`.
-| Version | `char[2]` | [Major, Minor] (eg. [1, 4] == v1.4)
+| Version | `char[2]` | Major, Minor (eg. `[1, 4]`)
 | Width | `uint32` |
 | Height | `uint32` |
-| Scale | `float32` |
+| TileScale | `float32` |
 | TextureCount | `uint32` |
 | TextureNameLength | `uint32` |
 | Textures | `char[TextureCount][TextureNameLength]`
